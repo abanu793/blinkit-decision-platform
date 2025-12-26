@@ -1,0 +1,149 @@
+# Blinkit AI Business Decision Platform
+
+This repository contains the **Blinkit AI Business Decision Platform**, a Streamlit-based web application for business intelligence, delivery delay prediction, and customer insights.
+
+---
+
+## 🚀 Features
+
+### 1. Marketing Intelligence
+- Track **daily revenue** and **marketing spend**.
+- Calculate **ROAS (Return on Ad Spend)**.
+- Visualize data with **line and area charts**.
+- Compare **revenue vs marketing spend** over time.
+
+### 2. Delay Risk Predictor
+- Predict the probability of an order being delayed.
+- Input features such as order hour, traffic, rider availability, distance, and weather.
+- Get actionable insights with **risk categorization**: Low, Medium, High.
+
+### 3. Customer Intelligence
+- Analyze **customer complaints** and classify issues:
+  - Late Delivery
+  - Damaged Item
+  - Poor Quality
+  - Other
+- Calculate **churn risk** based on delivery delays and order history.
+- Interactive visualization of issues and churn risk.
+
+### 4. AI Business Assistant
+- Ask business-related questions.
+- Get AI-generated actionable insights.
+- Fallback logic provides **default guidance** if API quota is exceeded.
+
+---
+
+## 📁 Project Structure
+
+# Blinkit AI Business Decision Platform
+
+This repository contains the **Blinkit AI Business Decision Platform**, a Streamlit-based web application for business intelligence, delivery delay prediction, and customer insights.
+
+---
+
+## 🚀 Features
+
+### 1. Marketing Intelligence
+- Track **daily revenue** and **marketing spend**.
+- Calculate **ROAS (Return on Ad Spend)**.
+- Visualize data with **line and area charts**.
+- Compare **revenue vs marketing spend** over time.
+
+### 2. Delay Risk Predictor
+- Predict the probability of an order being delayed.
+- Input features such as order hour, traffic, rider availability, distance, and weather.
+- Get actionable insights with **risk categorization**: Low, Medium, High.
+
+### 3. Customer Intelligence
+- Analyze **customer complaints** and classify issues:
+  - Late Delivery
+  - Damaged Item
+  - Poor Quality
+  - Other
+- Calculate **churn risk** based on delivery delays and order history.
+- Interactive visualization of issues and churn risk.
+
+### 4. AI Business Assistant
+- Ask business-related questions.
+- Get AI-generated actionable insights.
+- Fallback logic provides **default guidance** if API quota is exceeded.
+
+---
+
+## 📁 Project Structure
+
+blinkit-ai-platform/
+│
+├─ src/
+│ ├─ app.py # Streamlit main app
+│ ├─ ml/
+│ │ └─ models/ # Trained ML models
+│ └─ data/ # CSV data files
+│
+├─ data/
+│ ├─ blinkit_orders.csv
+│ ├─ blinkit_marketing_performance.csv
+│ ├─ customers.csv
+│ └─ customer_feedback.csv
+│
+├─ requirements.txt
+└─ README.md
+
+
+---
+
+## ⚙️ Installation
+
+1. Clone the repository:
+
+```bash
+git clone https://github.com/<your-username>/blinkit-decision-platform.git
+cd blinkit-decision-platform
+
+2. Create and activate a Python virtual environment:
+python -m venv env
+# Windows
+env\Scripts\activate
+# Mac/Linux
+source env/bin/activate
+
+
+3. Install dependencies:
+pip install -r requirements.txt
+
+
+Running the App
+streamlit run src/app.py
+-> Navigate through tabs:
+1. Marketing Intelligence
+2. Delay Risk Predictor
+3. Customer Intelligence
+4. AI Business Assistant
+
+Make sure your CSV data files are in src/data/.
+
+
+
+-> Technologies Used
+-> Python 3.11+
+-> Streamlit
+-> Pandas, NumPy
+-> Plotly Express
+-> scikit-learn / XGBoost (for ML model)
+-> OpenAI GPT-4o-mini API
+
+Notes
+
+AI Assistant requires a valid OpenAI API key stored in Streamlit secrets.
+CSV files must follow the required schema.
+All charts use industry-standard colors for clarity:
+    Revenue: Green
+    Marketing Spend: Red
+    ROAS: Blue
+
+
+
+Author
+
+Asma Banu
+Project: Blinkit AI Business Decision Platform
