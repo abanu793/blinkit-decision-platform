@@ -1,0 +1,21 @@
+# Ignore Python environment
+env/
+*.pyc
+__pycache__/
+
+# Ignore environment and secret files
+.env
+src/.streamlit/secrets.toml
+
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+# Ignore Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Ignore environment and secret files
+.env
+src/.streamlit/secrets.toml
+
+.env
